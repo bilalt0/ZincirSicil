@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun run *)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(curl -s http://localhost:3000)",
+      "Bash(npm --version)",
+      "Bash(npm run *)",
+      "Bash(curl -s http://localhost:8081)",
+      "Bash(curl -v http://localhost:8082)",
+      "Bash(curl -s http://localhost:8083)",
+      "Bash(npm install *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8080)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8081)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8082)",
+      "Bash(curl -s http://localhost:8082)",
+      "Bash(curl -s http://localhost:8082/query)",
+      "Bash(python3 -c \"import sys; d=sys.stdin.read\\(\\); print\\('OK - page loaded, size:', len\\(d\\), 'bytes'\\); print\\('Has CarChain:', 'CarChain' in d\\); print\\('Has error 500:', '500' in d[:200]\\)\")",
+      "Bash(curl -s http://localhost:8086)",
+      "Bash(curl *)",
+      "Bash(taskkill /F /IM node.exe)",
+      "Bash(netstat -ano)",
+      "PowerShell(Stop-Process *)",
+      "Bash(npx tsc *)",
+      "PowerShell(netstat *)",
+      "WebFetch(domain:localhost)"
+    ]
+  }
+}
