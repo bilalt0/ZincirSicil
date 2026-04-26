@@ -3,7 +3,7 @@
 **Blockchain tabanlı araç geçmiş doğrulama sistemi** — Her arabayı değiştirilemez bir NFT kaydına dönüştür.
 
 CarChain, Türkiye'nin 7 milyonun üzerinde yıllık ikinci el araç alım-satım işleminde yaşanan sahtekarlık ve bilgi eksikliği sorununu çözmek için geliştirilmiş bir Web3 uygulamasıdır. Araç kaza geçmişi, parça değişimleri, muayene kayıtları ve sahiplik değişiklikleri Polygon blok zincirine kalıcı olarak yazılır — kimse silemez, değiştiremez.
-
+Demo Video Linki: https://drive.google.com/file/d/1LpptLxQur26th825lfWJkHpMDXYFgKw0/view?usp=sharing
 ---
 
 ## Özellikler
